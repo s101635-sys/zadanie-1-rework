@@ -1,7 +1,7 @@
 # zadanie-1-rework
 
 
-
+Zadanie nie zawiera node modules ze wzgledu na ograniczenia githuba
 
 
 
